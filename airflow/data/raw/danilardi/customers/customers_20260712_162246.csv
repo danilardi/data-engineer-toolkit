@@ -1,0 +1,33 @@
+customer_id,name,email,phone,city,join_date,segment
+C00001,Embuh Mustofa,wastutikunthara@example.net,0814042898,Pasuruan,2025-04-19,Platinum
+C00002,  Drs. Luhung Firmansyah  ,wahyudintaufik@example.org,(0245) 207-7900,Mataram,2024-11-26,Regular
+C00003,Adhiarja Uwais,hnainggolan@example.net,(0285) 987 2341,Pasuruan,2025-11-28,Regular
+C00004,"Hj. Elma Permadi, S.E.I",tirtayasa11@example.net,+62-076-711-5438,Subulussalam,2025-01-12,Platinum
+C00005,"R. Malika Suartini, M.Pd",mustikanapitupulu@example.org,(055) 345 4406,depok,2025-04-29,Platinum
+C00006,Dewi Winarno,laksana63@example.net,+62 (791) 996-4791,Payakumbuh,2026-07-07,Regular
+C00007,"Ir. Xanana Simanjuntak, S.T.",rahayu55@example.org,+62-0238-372-3259,BANJARMASIN,2025-01-09,Platinum
+C00008,  Kanda Habibi  ,eka87@example.net,+62 (0286) 558-3429,JAMBI,2025-09-12,Gold
+C00009,Gandi Suryatmi,nurul29@example.net,+62 (36) 418-8890,Denpasar,2025-10-20,Gold
+C00010,Bala Hakim,adityahasanah@example.net,0897158164,Salatiga,2026-02-14,Platinum
+C00011,Cakrawala Marbun,unajmudin@example.net,+62-84-107-8627,tual,2025-03-19,Gold
+C00012,Dian Laksita,wasitalatika@example.net,(055) 988-2080,Bogor,2025-01-31,Platinum
+C00013,  Cemplunk Hassanah  ,claranajmudin@example.net,082 842 5048,Magelang,2025-05-11,Silver
+C00014,Kamaria Purnawati,himawanprastuti@example.net,(061) 969 5324,DENPASAR,2024-07-11,Platinum
+C00015,Puti Genta Prasetya,npermadi@example.net,+62 (0909) 214 4707,Palangkaraya,2025-05-04,Regular
+C00016,Yulia Mansur,epradana@example.com,+62 (0826) 359 0994,Subulussalam,2024-12-10,Silver
+C00017,Syahrini Rahayu,mitra02@example.org,+62-81-715-7208,Yogyakarta,2026-03-09,Gold
+C00018,dr. Gadang Lestari,osirait@example.net,083 112 5891,Kota Administrasi Jakarta Timur,2024-12-19,Silver
+C00019,Prayitna Nasyidah,astutienteng@example.net,+62 (080) 194 2612,SAWAHLUNTO,2026-03-01,Platinum
+C00020,Winda Laksmiwati,cakrabuanawasita@example.com,+62 (042) 374 8948,Parepare,2025-04-25,Gold
+C00021,Safina Simanjuntak,budi31@example.com,+62 (346) 137 5527,Bima,2026-06-28,Gold
+C00022,Rizki Suwarno,olivia77@example.org,+62 (943) 591-6911,Bau-Bau,2024-12-26,Regular
+C00023,Pia Situmorang,gangsarpurwanti@example.org,(0800) 239-1406,Kotamobagu,2026-04-22,Gold
+C00024,Ida Sihotang,kmansur@example.net,(057) 819 1037,Pariaman,2025-03-03,Silver
+C00025,"  drg. Maida Hastuti, M.Pd  ",saragihraden@example.net,+62 (049) 522 7222,Bogor,2026-01-01,Gold
+C00026,  Teddy Sitorus  ,prabawanasyiah@example.com,+62 (0443) 028-8920,Bengkulu,2025-10-16,Platinum
+C00027,Julia Thamrin,nsaputra@example.org,+62 (0326) 155 8416,Denpasar,2025-07-05,Platinum
+C00028,Jail Saputra,lasmanto51@example.org,(0258) 450 7988,sukabumi,2026-05-05,Gold
+C00029,Jaswadi Oktaviani,ysalahudin@example.com,+62-081-614-0406,Surabaya,2026-05-19,Gold
+C00030,Sari Damanik,balapati92@example.org,+62 (897) 170-5895,Singkawang,2026-03-19,Silver
+C00031,Omar Wacana,melanidina@example.net,+62-923-304-6285,Magelang,2026-04-11,Silver
+C00032,"H. Jarwi Mayasari, M.Kom.",saptonohilda@example.com,+62 (075) 087-8932,Payakumbuh,2026-06-30,Gold
